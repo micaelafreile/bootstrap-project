@@ -1,0 +1,61 @@
+
+.imageclass {
+    display:block; 
+    min-height:1px; 
+    width:100%;
+}
+
+.image-wrapper {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  
+  .image-wrapper img {
+    max-height: 100%;
+    object-fit: cover;
+  }
+
+  .Lemur {
+    text-decoration-color: black;
+    padding-top: 500px;
+    padding-right: 300px;
+    padding-left: 20px;
+}
+
+.badboy {
+    font-style: italic;
+    font-weight: 100;
+    font-size: 200px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 10px;
+    margin-top: 25px;
+}
+
+.p10{
+    padding-left: 20px;
+}
+
+.tablestyle {
+    text-decoration: dashed;
+    margin: 20px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+filter: invert(100%);
+}
+
+
+
+.textBoxes{
+  text-align: center;
+}
+
+.carouseItems {
+  margin-left: 100px;
+  padding-block: 100%;
+}
+
